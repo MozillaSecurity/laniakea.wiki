@@ -1,6 +1,3 @@
-
-<a name="AmazonEC2"><h2>Amazon EC2</h2></a>
-
 Add your AWS credentials to a custom profile inside your `~/.boto` configuration file.
 ```ini
 [profile laniakea]
