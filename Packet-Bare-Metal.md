@@ -1,6 +1,3 @@
-
-<a name="PacketBareMetal"><h2>Packet Bare Metal</h2></a>
-
 Add your Packet auth token and a project name with the associated project id to the `packet.json` configuration file.
 
 ```json
