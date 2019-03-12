@@ -1,5 +1,3 @@
-<a name="Azure"><h2>Azure</h2></a>
-
 Laniakea supports supports Azure by creating Virtual Machine instances using Azure Resource Management (ARM) Templates. These are JSON files that describe how a Virtual Machine should be
 set up and deployed. This includes parameters such as: machine size, OS parameters, configuration scripts, etc. An example template can be found in the laniaka/examples/azure/template.json. An example
 configuration script can be found at http://www.github.com/rforbes/azure-configs/deploy-domino.ps1
