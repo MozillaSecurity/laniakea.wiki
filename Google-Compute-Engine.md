@@ -9,19 +9,27 @@ Unlike the default support provided by [LibCloud](https://libcloud.readthedocs.i
 
 Run N instances with a custom Docker container declaration.
 ```bash
-python3 -m laniakea gce -declaration fuzzos.yml -create -count 5
+laniakea gce -declaration fuzzos.yml \
+  -create \
+  -count 5
 ```
 
 Run N preemptible instances with a custom Docker container declaration and add tags to each and list the instances after creation.
 ```bash
-python3 -m laniakea gce -declaration fuzzos.yml -create -count 5 -preemtible -tags foo bar baz
+laniakea gce -declaration fuzzos.yml \
+  -create \
+  -count 5 \
+  -preemtible \
+  -tags foo bar baz
 ```
 > Keep in mind that preemptible instances are only valid for max period of 24h and may terminate earlier.
 
 Terminate all instances using a certain tag.
 
 ```bash
-python3 -m laniakea gce -declaration fuzzos.yml -terminate -tags foo
+laniakea gce -declaration fuzzos.yml \
+  -terminate 
+  -tags foo
 ```
 
 
