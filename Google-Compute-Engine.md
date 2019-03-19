@@ -24,12 +24,13 @@ laniakea gce -declaration fuzzos.yml \
 ```
 > Keep in mind that preemptible instances are only valid for max period of 24h and may terminate earlier.
 
-Terminate all instances using a certain tag.
+Terminate all instances with a certain tag and are in the state `running`.
 
 ```bash
 laniakea gce -declaration fuzzos.yml \
   -terminate 
   -tags foo
+  -state running
 ```
 
 
