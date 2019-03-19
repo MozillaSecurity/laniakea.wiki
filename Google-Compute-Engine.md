@@ -28,8 +28,8 @@ Terminate all instances with a certain tag and are in the state `running`.
 
 ```bash
 laniakea gce -declaration fuzzos.yml \
-  -terminate 
-  -tags foo
+  -terminate \
+  -tags foo \
   -state running
 ```
 
