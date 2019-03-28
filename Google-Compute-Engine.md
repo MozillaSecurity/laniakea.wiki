@@ -22,7 +22,7 @@ laniakea gce -declaration fuzzos.yml \
   -preemtible \
   -tags foo bar baz
 ```
-> Keep in mind that preemptible instances are only valid for max period of 24h and may terminate earlier.
+> Keep in mind that preemptible instances are only valid for a max period of 24h and may terminate earlier.
 
 Terminate all instances with a certain tag and are in the state `running`.
 
